@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: 50px auto;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  background: #22c55e;
+  color: #000;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #16a34a;
+}
+
+#report {
+  margin-top: 30px;
+  text-align: left;
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.pass {
+  color: #22c55e;
+}
+
+.fail {
+  color: #ef4444;
+}
+
+.section-title {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #38bdf8;
+}
